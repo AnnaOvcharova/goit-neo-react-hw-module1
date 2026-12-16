@@ -1,0 +1,16 @@
+.list {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 32px auto;
+}
+
+.item {
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 16px;
+  width: 110px;
+  background-color: #fff;
+}
